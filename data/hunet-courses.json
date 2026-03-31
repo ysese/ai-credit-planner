@@ -1,0 +1,788 @@
+{
+  "보육": [
+    {
+      "id": "GM000001339",
+      "name": "특수아동이해",
+      "designCategory": 0,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001338",
+      "name": "어린이집운영관리",
+      "designCategory": 0,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001337",
+      "name": "아동영양학",
+      "designCategory": 0,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001336",
+      "name": "아동간호학",
+      "designCategory": 0,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001335",
+      "name": "아동건강교육",
+      "designCategory": 0,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001334",
+      "name": "보육학개론",
+      "designCategory": 0,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001333",
+      "name": "보육교사론",
+      "designCategory": 0,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001332",
+      "name": "놀이지도",
+      "designCategory": 0,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001331",
+      "name": "보육과정",
+      "designCategory": 0,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001330",
+      "name": "아동미술",
+      "designCategory": 0,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001329",
+      "name": "아동동작",
+      "designCategory": 0,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001328",
+      "name": "영유아발달",
+      "designCategory": 0,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001327",
+      "name": "아동음악",
+      "designCategory": 0,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001326",
+      "name": "아동관찰및행동연구",
+      "designCategory": 0,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001325",
+      "name": "아동수학지도",
+      "designCategory": 0,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001324",
+      "name": "아동안전관리",
+      "designCategory": 0,
+      "hasCertificate": false
+    }
+  ],
+  "반려동물관리": [
+    {
+      "id": "GM000001320",
+      "name": "공중위생",
+      "designCategory": 0,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001310",
+      "name": "반려동물",
+      "designCategory": 0,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001270",
+      "name": "야생동물",
+      "designCategory": 0,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001265",
+      "name": "사료학",
+      "designCategory": 0,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001256",
+      "name": "생명과학",
+      "designCategory": 0,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001224",
+      "name": "동물번식학",
+      "designCategory": 0,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001213",
+      "name": "기초동물훈련",
+      "designCategory": 0,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001212",
+      "name": "반려견품종학",
+      "designCategory": 0,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001192",
+      "name": "동물행동심리학",
+      "designCategory": 0,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001191",
+      "name": "동물해부생리학",
+      "designCategory": 0,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001190",
+      "name": "동물질병학",
+      "designCategory": 0,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001189",
+      "name": "동물유전육종학",
+      "designCategory": 0,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001188",
+      "name": "동물영양학",
+      "designCategory": 0,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001187",
+      "name": "동물시설과환경",
+      "designCategory": 0,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001186",
+      "name": "동물복지및법규",
+      "designCategory": 0,
+      "hasCertificate": true
+    }
+  ],
+  "한국어교원": [
+    {
+      "id": "GM000001317",
+      "name": "한국어문법론",
+      "designCategory": 1,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001316",
+      "name": "한국문학개론",
+      "designCategory": 2,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001311",
+      "name": "언어학개론",
+      "designCategory": 1,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001275",
+      "name": "외국어로서의한국어능력평가론",
+      "designCategory": 1,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001274",
+      "name": "외국어로서의한국어교재론",
+      "designCategory": 1,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001273",
+      "name": "외국어로서의한국어교육실습",
+      "designCategory": 1,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001272",
+      "name": "외국어로서의한국어교육개론",
+      "designCategory": 1,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001247",
+      "name": "현대한국사회",
+      "designCategory": 1,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001222",
+      "name": "외국인을위한한국문화교육론",
+      "designCategory": 1,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001220",
+      "name": "외국어습득론",
+      "designCategory": 1,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001219",
+      "name": "외국어로서의한국어학개론",
+      "designCategory": 1,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001218",
+      "name": "외국어로서의한국어표현교육론",
+      "designCategory": 1,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001217",
+      "name": "외국어로서의한국어이해교육론",
+      "designCategory": 1,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001216",
+      "name": "외국어로서의한국어발음교육론",
+      "designCategory": 1,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001214",
+      "name": "외국어로서의한국어문법교육론",
+      "designCategory": 1,
+      "hasCertificate": false
+    }
+  ],
+  "사회복지사": [
+    {
+      "id": "GM000001315",
+      "name": "학교사회복지론",
+      "designCategory": 2,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001314",
+      "name": "자원봉사론",
+      "designCategory": 3,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001312",
+      "name": "여성복지론",
+      "designCategory": 3,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001309",
+      "name": "사회복지정책론",
+      "designCategory": 2,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001282",
+      "name": "장애인복지론",
+      "designCategory": 3,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001278",
+      "name": "인간행동의심리학적이해",
+      "designCategory": 1,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001277",
+      "name": "인간행동과사회환경",
+      "designCategory": 2,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001269",
+      "name": "사회복지조사론",
+      "designCategory": 3,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001268",
+      "name": "사회복지실천론",
+      "designCategory": 3,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001267",
+      "name": "사회복지실천기술론",
+      "designCategory": 3,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001266",
+      "name": "사회복지법제와실천",
+      "designCategory": 2,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001263",
+      "name": "사회복지학개론",
+      "designCategory": 4,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001262",
+      "name": "사회복지행정론",
+      "designCategory": 2,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001261",
+      "name": "사회복지현장실습",
+      "designCategory": 2,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001246",
+      "name": "청소년복지론",
+      "designCategory": 3,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001244",
+      "name": "지역사회복지론",
+      "designCategory": 3,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001237",
+      "name": "정신건강론",
+      "designCategory": 3,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001228",
+      "name": "건강가정론",
+      "designCategory": 2,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001225",
+      "name": "가족생활교육",
+      "designCategory": 2,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001223",
+      "name": "가족상담및가족치료",
+      "designCategory": 3,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001221",
+      "name": "가족복지론",
+      "designCategory": 3,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001211",
+      "name": "노인복지론",
+      "designCategory": 3,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001210",
+      "name": "아동복지론",
+      "designCategory": 3,
+      "hasCertificate": true
+    }
+  ],
+  "경영학": [
+    {
+      "id": "GM000001313",
+      "name": "인터넷마케팅",
+      "designCategory": 2,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001279",
+      "name": "인적자원관리",
+      "designCategory": 4,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001276",
+      "name": "인간관계론",
+      "designCategory": 4,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001255",
+      "name": "생산관리",
+      "designCategory": 4,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001243",
+      "name": "지식재산개론",
+      "designCategory": 1,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001242",
+      "name": "중급재무회계Ⅱ",
+      "designCategory": 4,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001238",
+      "name": "조직행동론",
+      "designCategory": 3,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001235",
+      "name": "경영혁신",
+      "designCategory": 4,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001234",
+      "name": "경영학개론",
+      "designCategory": 5,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001233",
+      "name": "재무관리",
+      "designCategory": 4,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001232",
+      "name": "경영통계학",
+      "designCategory": 3,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001231",
+      "name": "경영정책론",
+      "designCategory": 3,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001230",
+      "name": "경영정보시스템",
+      "designCategory": 4,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001226",
+      "name": "원가관리회계Ⅰ",
+      "designCategory": 4,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001206",
+      "name": "국제경영",
+      "designCategory": 3,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001205",
+      "name": "소비자심리학",
+      "designCategory": 4,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001203",
+      "name": "세법",
+      "designCategory": 3,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001201",
+      "name": "세무회계Ⅰ",
+      "designCategory": 4,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001200",
+      "name": "광고학",
+      "designCategory": 3,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001196",
+      "name": "경제학개론",
+      "designCategory": 4,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001195",
+      "name": "마케팅원론",
+      "designCategory": 4,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001194",
+      "name": "마케팅관리론",
+      "designCategory": 3,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001193",
+      "name": "리더십",
+      "designCategory": 3,
+      "hasCertificate": true
+    }
+  ],
+  "심리학": [
+    {
+      "id": "GM000001308",
+      "name": "사이버심리학",
+      "designCategory": 1,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001287",
+      "name": "학습심리학",
+      "designCategory": 0,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001281",
+      "name": "임상심리학",
+      "designCategory": 0,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001280",
+      "name": "인지심리학",
+      "designCategory": 0,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001260",
+      "name": "사회심리학",
+      "designCategory": 1,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001259",
+      "name": "산업심리학",
+      "designCategory": 2,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001258",
+      "name": "상담심리학",
+      "designCategory": 2,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001257",
+      "name": "상담이론과실제",
+      "designCategory": 1,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001253",
+      "name": "생활지도와상담",
+      "designCategory": 1,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001241",
+      "name": "발달심리",
+      "designCategory": 0,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001236",
+      "name": "정서심리학",
+      "designCategory": 0,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001229",
+      "name": "이상심리학",
+      "designCategory": 0,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001215",
+      "name": "대인관계의심리학",
+      "designCategory": 1,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001209",
+      "name": "아동발달",
+      "designCategory": 1,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001207",
+      "name": "심리학개론",
+      "designCategory": 3,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001204",
+      "name": "교육심리학",
+      "designCategory": 3,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001197",
+      "name": "성격심리학",
+      "designCategory": 0,
+      "hasCertificate": true
+    }
+  ],
+  "평생교육사": [
+    {
+      "id": "GM000001286",
+      "name": "평생교육프로그램개발론",
+      "designCategory": 0,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001285",
+      "name": "평생교육방법론",
+      "designCategory": 0,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001284",
+      "name": "평생교육론",
+      "designCategory": 1,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001283",
+      "name": "평생교육경영론",
+      "designCategory": 0,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001245",
+      "name": "직업·진로설계",
+      "designCategory": 0,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001227",
+      "name": "원격교육론",
+      "designCategory": 0,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001202",
+      "name": "교육사회학",
+      "designCategory": 1,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001199",
+      "name": "성인학습및상담",
+      "designCategory": 0,
+      "hasCertificate": false
+    }
+  ],
+  "공인회계사": [
+    {
+      "id": "GM000001271",
+      "name": "연결회계",
+      "designCategory": 2,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001264",
+      "name": "비영리조직회계",
+      "designCategory": 2,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001252",
+      "name": "회계정보시스템론",
+      "designCategory": 3,
+      "hasCertificate": true
+    },
+    {
+      "id": "GM000001251",
+      "name": "회계정보시스템Ⅰ",
+      "designCategory": 2,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001250",
+      "name": "회계이론",
+      "designCategory": 3,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001249",
+      "name": "회계원리",
+      "designCategory": 4,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001248",
+      "name": "회계감사",
+      "designCategory": 3,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001240",
+      "name": "중급재무회계Ⅰ",
+      "designCategory": 4,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001239",
+      "name": "미국세법",
+      "designCategory": 2,
+      "hasCertificate": false
+    },
+    {
+      "id": "GM000001208",
+      "name": "기업법",
+      "designCategory": 0,
+      "hasCertificate": false
+    }
+  ],
+  "교양": [
+    {
+      "id": "GM000001254",
+      "name": "생활예절",
+      "designCategory": 0,
+      "hasCertificate": true
+    }
+  ]
+}
